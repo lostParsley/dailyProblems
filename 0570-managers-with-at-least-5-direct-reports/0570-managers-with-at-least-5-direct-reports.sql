@@ -1,8 +1,7 @@
 # Write your MySQL query statement below
-select name 
-from Employee e
-where e.id in 
-(select managerId 
-from Employee 
-group by managerId 
-having count(distinct id) >= 5)
+select e1.name
+
+from Employee e1 , Employee e2 
+where e1.id = e2.managerId
+group by e1.id
+having count(e2.managerId) > 4
