@@ -1,15 +1,8 @@
-select
-    ROUND(
-        COUNT(DISTINCT a.player_id) /
-        (SELECT COUNT(DISTINCT player_id) FROM Activity),
-        2
-    ) AS fraction
-from Activity a
-join 
-    (SELECT
-            player_id,
-            MIN(event_date) AS first_date
-        FROM Activity
-        GROUP BY player_id) as t
-on a.player_id = t.player_id and a.event_date = date_add(t.first_date , interval 1 day)
-    
+select round(count(a1.player_id) / (select count(distinct player_id) from Activity), 2) as fraction
+from Activity a1 
+join Activity a2 on a1.player_id = a2.player_id and datediff(a2.event_date , a1.event_date) = 1 
+where a1.event_date = (
+    select min(event_date) 
+    from Activity 
+    where a1.player_id = player_id
+)
