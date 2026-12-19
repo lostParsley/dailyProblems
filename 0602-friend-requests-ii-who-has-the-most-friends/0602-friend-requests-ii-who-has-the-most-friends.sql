@@ -1,11 +1,14 @@
-# Write your MySQL query statement below
-select id , num 
-from
-(select id , count(id) as num
-from 
-(select requester_id as id from RequestAccepted 
-union  all
-select accepter_id from RequestAccepted ) as p 
-group by p.id ) as q
-order by num desc
-limit 1
+WITH tmp AS (
+    SELECT requester_id AS id
+    FROM RequestAccepted
+
+    UNION ALL
+
+    SELECT accepter_id AS id
+    FROM RequestAccepted
+)
+SELECT id, COUNT(*) AS num
+FROM tmp
+GROUP BY id
+ORDER BY num DESC
+LIMIT 1;
