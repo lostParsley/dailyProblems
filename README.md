@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1664-find-users-with-valid-e-mails](https://github.com/lostParsley/dailyProblems/tree/master/1664-find-users-with-valid-e-mails) |
 | [1683-invalid-tweets](https://github.com/lostParsley/dailyProblems/tree/master/1683-invalid-tweets) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/lostParsley/dailyProblems/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
+| [1789-primary-department-for-each-employee](https://github.com/lostParsley/dailyProblems/tree/master/1789-primary-department-for-each-employee) |
 | [1934-confirmation-rate](https://github.com/lostParsley/dailyProblems/tree/master/1934-confirmation-rate) |
 | [2057-count-salary-categories](https://github.com/lostParsley/dailyProblems/tree/master/2057-count-salary-categories) |
 ## Depth-First Search
