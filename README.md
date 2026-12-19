@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0620-not-boring-movies](https://github.com/lostParsley/dailyProblems/tree/master/0620-not-boring-movies) |
 | [0626-exchange-seats](https://github.com/lostParsley/dailyProblems/tree/master/0626-exchange-seats) |
 | [1068-product-sales-analysis-i](https://github.com/lostParsley/dailyProblems/tree/master/1068-product-sales-analysis-i) |
+| [1070-product-sales-analysis-iii](https://github.com/lostParsley/dailyProblems/tree/master/1070-product-sales-analysis-iii) |
 | [1174-immediate-food-delivery-ii](https://github.com/lostParsley/dailyProblems/tree/master/1174-immediate-food-delivery-ii) |
 | [1193-monthly-transactions-i](https://github.com/lostParsley/dailyProblems/tree/master/1193-monthly-transactions-i) |
 | [1211-queries-quality-and-percentage](https://github.com/lostParsley/dailyProblems/tree/master/1211-queries-quality-and-percentage) |
