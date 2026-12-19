@@ -1,19 +1,13 @@
+with tmp as (
+    select d.name as Department , e.name as Employee , e.salary , 
+    dense_rank () over (
+        partition by d.name 
+        order by e.salary desc
+    ) as rn
+    from Employee e
+    join Department d on e.departmentId = d.id
+)
 
-select departmentName as Department , name as Employee , Salary
-from 
-(SELECT *,
-       DENSE_RANK() OVER (
-           PARTITION BY p.departmentId
-           ORDER BY p.salary DESC
-       ) AS rnk
-FROM (
-    SELECT e.id AS employeeId,
-           e.name,
-           e.salary,
-           e.departmentId,
-           d.name AS departmentName
-    FROM Employee e
-    JOIN Department d
-        ON e.departmentId = d.id
-) AS p) q 
-where rnk <= 3
+select department , Employee , salary
+from tmp 
+where rn <= 3
